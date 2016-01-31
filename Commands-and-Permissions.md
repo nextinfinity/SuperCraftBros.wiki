@@ -16,7 +16,7 @@
 * **`/scb create <name>`**
  * Creates an arena with the current WorldEdit region selection.
 * **`/scb delete <name>`**
- *Deletes an arena.
+ * Deletes an arena.
 * **`/scb setspawn next`**
  * Adds a spawnpoint to the arena you're currently standing in.
 * **`/scb setlobby <arena>`**
