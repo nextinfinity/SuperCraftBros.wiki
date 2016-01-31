@@ -27,17 +27,7 @@ In addition to creating an arena, you can also change the number of players requ
  * **Line 3:** `<class name here>`
 1. Your class sign is now active!
 
-Currently, classes are limited to pre-configured classes included in the plugin. Eventually, support will be added for player-defined classes.
-* Blaze
-* Cactus
-* Creeper
-* Enderman
-* Ghast
-* Skeleton
-* Spider
-* Witch
-* Wither
-* Zombie
+As of version 1.3.1, classes are completely customizable! You may use the format to edit or remove the default classes as well as add your own classes. The default classes.yml file can be viewed [here](http://pastebin.com/zP4J2xJP) and an explanation of each data value can be found [here](http://pastebin.com/cAWupUUg).
 
 ***
 
@@ -55,4 +45,12 @@ use-percents: false
 # start when it meets the player requirements for a game. By default, it is
 # 60 seconds but you can change it as you please.
 countdown: 60
+
+#Only teleport players who are in an arena when they join
+#This feature is mainly for servers that want this plugin in a single world
+use-arena-teleport: false
+
+#Amount to award players for winning
+#This will not trigger if Vault is not installed
+winning-economy: 1000
 ```
