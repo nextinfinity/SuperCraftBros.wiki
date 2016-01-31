@@ -7,8 +7,9 @@ Originally based off the classic Nintendo game, **SuperCraftBros** is a class-ba
 # Installation
 
 1. Download and install [WorldEdit](http://builds.enginehub.org/job/worldedit).
+1. Download and install [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) if economy support is desired.
 1. Download the SuperCraftBros plugin from [SpigotMC.org](https://www.spigotmc.org/resources/super-craft-bros-reloaded.9437/).
-1. Upload the `SuperCraftBros.jar` file into your `plugins/` folder.
+1. Upload the `SuperCraftBros.jar` file and dependencies into your `plugins/` folder.
 1. Restart your server.
 1. Begin configuring SuperCraftBros!
 
@@ -20,11 +21,13 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
 
 1. Type `/scb setlobbyspawn` to set the global server lobby spawn (if you have not done so already).
 1. Select the entire region you would like to make an arena. with WorldEdit
-1. Type `/scb createarena` to register the arena in the plugin.
-1. Type `/scb setlobby <arena #>` to set the lobby for the arena.
+1. Type `/scb create <name>` to register the arena in the plugin.
+1. Type `/scb setlobby <arena>` to set the lobby for the arena.
 1. Type `/scb setspawn next` to set spawnpoints in the arena you are standing in.
-1. Type `/scb enable <arena #>` to enable an arena.
-1. You can now type `/scb join <arena #>` to join an arena!
+1. Type `/scb setmin <arena> <#>` to set the minimum players for an arena.
+1. Type `/scb setmax <arena> <#>` to set the maximum players for an arena.
+1. Type `/scb enable <arena>` to enable an arena.
+1. You can now type `/scb join <arena>` to join an arena!
 
 ## Class Configuration
 
@@ -53,5 +56,6 @@ More information can be found on the [Configuration](https://github.com/nextinfi
 
 **This plugin requires:**
 
-* [Spigot 1.8.7](https://hub.spigotmc.org/jenkins/job/BuildTools/)
+* [Spigot 1.8.X](https://hub.spigotmc.org/jenkins/job/BuildTools/)
 * [WorldEdit 6](http://builds.enginehub.org/job/worldedit)
+* [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) (Optional)
