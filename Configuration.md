@@ -6,15 +6,15 @@ Although it may seem complicated at first, this plugin makes configuration painl
 
 ## Arena Configuration
 
-1. Type `/scb setlobbyspawn` to set the global server lobby spawn (if you have not done so already).
+1. Type `/scb setgloballobby` to set the global server lobby spawn (if you have not done so already).
 1. Select the entire region you would like to make an arena. with WorldEdit
-1. Type `/scb createarena` to register the arena in the plugin.
-1. Type `/scb setlobby <arena #>` to set the lobby for the arena.
+1. Type `/scb create <name>` to register the arena in the plugin.
+1. Type `/scb setlobby <arena>` to set the lobby for the arena.
 1. Type `/scb setspawn next` to set spawnpoints in the arena you are standing in.
-1. Type `/scb enable <arena #>` to enable an arena.
-1. You can now type `/scb join <arena #>` to join an arena!
-
-In addition to creating an arena, you can also change the number of players required and the maximum number of players for a map by using `/scb <setmin|setmax> <arena #> <number of players>`.
+1. Type `/scb setmin <arena> <#>` to set the minimum players for an arena.
+1. Type `/scb setmax <arena> <#>` to set the maximum players for an arena.
+1. Type `/scb enable <arena>` to enable an arena.
+1. You can now type `/scb join <arena>` to join an arena!
 
 ***
 
