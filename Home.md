@@ -19,7 +19,7 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
 
 ## Arena Configuration
 
-1. Type `/scb setlobbyspawn` to set the global server lobby spawn (if you have not done so already).
+1. Type `/scb setgloballobby` to set the global server lobby spawn (if you have not done so already).
 1. Select the entire region you would like to make an arena. with WorldEdit
 1. Type `/scb create <name>` to register the arena in the plugin.
 1. Type `/scb setlobby <arena>` to set the lobby for the arena.
