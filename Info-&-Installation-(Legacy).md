@@ -42,11 +42,11 @@ More information can be found on the [Configuration](https://github.com/nextinfi
 
 # Configuration
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration)
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration-(Legacy))
 
 # Commands and Permissions
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Commands-and-Permissions)
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Commands-and-Permissions-(Legacy))
 
 # Changelog
 
