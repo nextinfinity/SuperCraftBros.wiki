@@ -7,6 +7,7 @@ Originally based off the classic Nintendo game, **SuperCraftBros** is a class-ba
 # Installation
 
 [Version 2 Installation (1.13+)](https://github.com/nextinfinity/SuperCraftBros/wiki/Installation)
+
 [Version 1 Installation (< 1.13)](https://github.com/nextinfinity/SuperCraftBros/wiki/Info-&-Installation-(Legacy))
 
 # Getting Started
