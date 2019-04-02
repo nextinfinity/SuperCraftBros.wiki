@@ -27,3 +27,5 @@ This page contains an explanation of all nodes in the SuperCraftBros config.yml 
 * join-teleport: Whether to join all players to the global lobby on join. (default: true)
 ## SCB
 * lives: The amount of lives each player starts with. (default: 3)
+## Lobby
+* If set, contains the global lobby location. May be set using /scb setlobby. (default: unset)
