@@ -20,7 +20,7 @@ If you already have a schematic, place the schematic in the SuperCraftBros/schem
 
 If you do not have a schematic, select your region using WorldEdit and use /scb createarena <name>. The schematic will be created and placed in the folder for you. No restart is needed before editing.
 
-After your schematic is in the schematics folder, use /scb editarena <name>. To open an arena editor.
+After your schematic is in the schematics folder, use /scb editarena <name> to open an arena editor.
 
 After the arena has been edited and saved, it will be joinable. If you wish to remove the arena, either delete the arena from the schematics folder or remove the entry from the arenas.yml file and restart the server.
 
