@@ -24,12 +24,8 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
 
 # Configuration
 
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration-(Legacy))
+[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Configuration)
 
 # Commands and Permissions
 
 [Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Commands-and-Permissions)
-
-# Changelog
-
-[Read more…](https://github.com/nextinfinity/SuperCraftBros/wiki/Changelog)
