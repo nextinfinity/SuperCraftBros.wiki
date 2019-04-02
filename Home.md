@@ -16,11 +16,17 @@ If you're just getting started using SuperCraftBros, it's easy to have your own 
 
 ## Arena Configuration
 
+If you already have a schematic, place the schematic in the SuperCraftBros/schematics folder and restart the server.
 
+If you do not have a schematic, select your region using WorldEdit and use /scb createarena <name>. The schematic will be created and placed in the folder for you. No restart is needed before editing.
+
+After your schematic is in the schematics folder, use /scb editarena <name>. To open an arena editor.
+
+After the arena has been edited and saved, it will be joinable. If you wish to remove the arena, either delete the arena from the schematics folder or remove the entry from the arenas.yml file and restart the server.
 
 ## Class Configuration
 
-
+Classes are edited using a GUI. This GUI may be brought up using /scb editclass [class name], and the GUI contains instructions for its usage. Classes may be edited directly in the config file, but this may have unintended consequences and is not recommended.
 
 # Configuration
 
